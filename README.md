@@ -1,5 +1,7 @@
 # Atelier AI — Multi-Agent Home-Decor E-Commerce Copilot
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-ecommerce--multiagent--copilot--app.vercel.app-111827?style=flat&logo=vercel&logoColor=white)](https://ecommerce-multiagent-copilot-app.vercel.app)
+
 A full-stack AI-powered multi-agent conversational shopping assistant built with **FastAPI**, **React**, **TypeScript**, and **Vite**. Designed for production observability and zero-key local execution, it combines a curated 26-item home-decor catalog, hybrid BM25 + dense feature-vector search with progressive filter fallback, side-by-side product comparison, cohesive room-style curation, multi-turn conversation summarization, and a 3-layer safety & scope guardrail pipeline — all surfaced in a live **Multi-Agent Execution Trace & Guardrail Inspector** UI.
 
 ## Architecture
